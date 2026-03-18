@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LearnVerse — The modern e-learning platform. Browse 200+ expert-led courses in development, design, business and more. Start learning today.">
+  <meta name="keywords" content="e-learning, online courses, education, development, design, programming">
+  <title>LearnVerse — Learn Without Limits</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- ═══════════════════════════════════════════
+       HEADER
+       ═══════════════════════════════════════════ -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <!-- Logo -->
+      <a href="index.html" class="header__logo" aria-label="LearnVerse Home">
+        <div class="header__logo-icon">🎓</div>
+        <div class="header__logo-text">Learn<span>Verse</span></div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="header__nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="#hero" class="nav__link active">Home</a></li>
+          <li><a href="#categories" class="nav__link">Categories</a></li>
+          <li><a href="#courses" class="nav__link">Courses</a></li>
+          <li><a href="#how-it-works" class="nav__link">How It Works</a></li>
+          <li><a href="#testimonials" class="nav__link">Testimonials</a></li>
+          <li><a href="#faq" class="nav__link">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <!-- Actions -->
+      <div class="header__actions">
+        <a href="#recently-viewed" class="wishlist-chip" id="wishlist-chip" aria-label="Open wishlist">
+          <span>Wishlist</span>
+          <span class="wishlist-chip__count" id="wishlist-count">0</span>
+        </a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </button>
+        <a href="#courses" class="btn btn--primary btn--sm">Get Started</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu__inner">
+      <a href="#hero" class="mobile-menu__link active">Home</a>
+      <a href="#categories" class="mobile-menu__link">Categories</a>
+      <a href="#courses" class="mobile-menu__link">Courses</a>
+      <a href="#how-it-works" class="mobile-menu__link">How It Works</a>
+      <a href="#testimonials" class="mobile-menu__link">Testimonials</a>
+      <a href="#faq" class="mobile-menu__link">FAQ</a>
+      <a href="#courses" class="btn btn--primary btn--lg" style="margin-top: var(--sp-6);">Get Started</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ═══════════════════════════════════════
+         HERO
+         ═══════════════════════════════════════ -->
+    <section class="hero" id="hero">
+      <div class="hero__bg">
+        <div class="hero__blob hero__blob--1"></div>
+        <div class="hero__blob hero__blob--2"></div>
+        <div class="hero__blob hero__blob--3"></div>
+        <div class="hero__grid-pattern"></div>
+      </div>
+
+      <div class="container">
+        <div class="hero__content">
+          <div class="hero__text">
+            <div class="hero__badge">
+              <span class="hero__badge-dot"></span>
+              New courses added weekly
+            </div>
+            <h1 class="hero__title">
+              Unlock Your Potential with <span class="hero__title-highlight">World-Class Learning</span>
+            </h1>
+            <p class="hero__desc">
+              Join thousands of learners mastering new skills with expert-led courses. 
+              From coding to design, business to creativity — your journey starts here.
+            </p>
+            <div class="hero__actions">
+              <a href="#courses" class="btn btn--primary btn--lg">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                Browse Courses
+              </a>
+              <a href="#how-it-works" class="btn btn--secondary btn--lg">
+                Learn More
+              </a>
+            </div>
+            <div class="hero__stats-mini">
+              <div class="hero__stats-mini-item">
+                <span class="hero__stats-mini-num">25K+</span>
+                <span class="hero__stats-mini-label">Active Students</span>
+              </div>
+              <div class="hero__stats-mini-item">
+                <span class="hero__stats-mini-num">200+</span>
+                <span class="hero__stats-mini-label">Courses</span>
+              </div>
+              <div class="hero__stats-mini-item">
+                <span class="hero__stats-mini-num">50+</span>
+                <span class="hero__stats-mini-label">Expert Instructors</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__visual">
+            <div class="hero__cards">
+              <div class="hero__float-card">
+                <div class="hero__float-card-icon">💻</div>
+                <div class="hero__float-card-title">Web Development</div>
+                <div class="hero__float-card-sub">42 Courses</div>
+              </div>
+              <div class="hero__float-card">
+                <div class="hero__float-card-icon">🎨</div>
+                <div class="hero__float-card-title">UI/UX Design</div>
+                <div class="hero__float-card-sub">28 Courses</div>
+              </div>
+              <div class="hero__float-card">
+                <div class="hero__float-card-icon">📊</div>
+                <div class="hero__float-card-title">Data Science</div>
+                <div class="hero__float-card-sub">35 Courses</div>
+              </div>
+              <div class="hero__float-card">
+                <div class="hero__float-card-icon">📱</div>
+                <div class="hero__float-card-title">Mobile Apps</div>
+                <div class="hero__float-card-sub">19 Courses</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         STATS BAR
+         ═══════════════════════════════════════ -->
+    <section class="stats-bar" data-reveal>
+      <div class="container">
+        <div class="stats-bar__inner" id="stats-bar">
+          <div class="stat">
+            <div class="stat__icon">🎓</div>
+            <div class="stat__number"><span data-count="25000">0</span>+</div>
+            <div class="stat__label">Students Enrolled</div>
+          </div>
+          <div class="stat">
+            <div class="stat__icon">📚</div>
+            <div class="stat__number"><span data-count="200">0</span>+</div>
+            <div class="stat__label">Courses Available</div>
+          </div>
+          <div class="stat">
+            <div class="stat__icon">👨‍🏫</div>
+            <div class="stat__number"><span data-count="50">0</span>+</div>
+            <div class="stat__label">Expert Instructors</div>
+          </div>
+          <div class="stat">
+            <div class="stat__icon">⭐</div>
+            <div class="stat__number"><span data-count="98">0</span>%</div>
+            <div class="stat__label">Satisfaction Rate</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         CATEGORIES
+         ═══════════════════════════════════════ -->
+    <section class="categories section" id="categories">
+      <div class="container">
+        <div class="section__header" data-reveal>
+          <span class="section__subtitle">Browse by Topic</span>
+          <h2 class="section__title">Explore Categories</h2>
+          <p class="section__desc">Find the perfect course from our wide range of subjects taught by industry experts.</p>
+        </div>
+        <div class="categories__list" data-reveal-stagger id="categories-list">
+          <button class="category-pill active" data-category="all">
+            <span class="category-pill__icon">🌐</span> All Courses
+          </button>
+          <button class="category-pill" data-category="development">
+            <span class="category-pill__icon">💻</span> Development
+          </button>
+          <button class="category-pill" data-category="design">
+            <span class="category-pill__icon">🎨</span> Design
+          </button>
+          <button class="category-pill" data-category="business">
+            <span class="category-pill__icon">📈</span> Business
+          </button>
+          <button class="category-pill" data-category="marketing">
+            <span class="category-pill__icon">📣</span> Marketing
+          </button>
+          <button class="category-pill" data-category="photography">
+            <span class="category-pill__icon">📷</span> Photography
+          </button>
+          <button class="category-pill" data-category="music">
+            <span class="category-pill__icon">🎵</span> Music
+          </button>
+          <button class="category-pill" data-category="data-science">
+            <span class="category-pill__icon">📊</span> Data Science
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         FEATURED COURSES
+         ═══════════════════════════════════════ -->
+    <section class="catalog section" id="courses">
+      <div class="container">
+        <div class="section__header" data-reveal>
+          <span class="section__subtitle">Learn from the best</span>
+          <h2 class="section__title">Featured Courses</h2>
+          <p class="section__desc">Hand-picked courses to help you advance your career and learn new skills.</p>
+        </div>
+
+        <div class="catalog__toolbar" data-reveal>
+          <div class="search-box">
+            <div class="search-box__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </div>
+            <input type="text" class="search-box__input" id="course-search" placeholder="Search courses by title or instructor..." aria-label="Search courses">
+          </div>
+          <div class="catalog__toolbar-controls">
+            <select class="catalog-select" id="course-sort" aria-label="Sort courses">
+              <option value="popular">Most Popular</option>
+              <option value="rating">Highest Rated</option>
+              <option value="price-low">Price: Low to High</option>
+              <option value="price-high">Price: High to Low</option>
+              <option value="title">Title: A-Z</option>
+            </select>
+            <button class="catalog-toggle" id="wishlist-filter" type="button" aria-pressed="false">
+              Wishlisted Only
+            </button>
+          </div>
+          <p class="catalog__count" id="course-count"></p>
+        </div>
+
+        <div class="catalog__grid" id="courses-grid">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <section class="section recently-viewed" id="recently-viewed">
+      <div class="container">
+        <div class="section__header" data-reveal>
+          <span class="section__subtitle">Your Activity</span>
+          <h2 class="section__title">Recently Viewed Courses</h2>
+          <p class="section__desc" id="recent-courses-empty">Your recently opened courses will appear here.</p>
+        </div>
+        <div class="catalog__grid" id="recent-courses-grid"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         HOW IT WORKS
+         ═══════════════════════════════════════ -->
+    <section class="how-it-works section" id="how-it-works">
+      <div class="container">
+        <div class="section__header" data-reveal>
+          <span class="section__subtitle">Simple & Easy</span>
+          <h2 class="section__title">How It Works</h2>
+          <p class="section__desc">Start your learning journey in three simple steps.</p>
+        </div>
+
+        <div class="steps-grid" data-reveal-stagger>
+          <div class="step-card">
+            <div class="step-card__number">1</div>
+            <div class="step-card__icon">🔍</div>
+            <h4 class="step-card__title">Browse & Discover</h4>
+            <p class="step-card__desc">Explore our extensive library of courses across multiple categories and find what inspires you.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-card__number">2</div>
+            <div class="step-card__icon">📝</div>
+            <h4 class="step-card__title">Enroll & Learn</h4>
+            <p class="step-card__desc">Sign up for courses at your own pace. Access video lessons, quizzes, and hands-on projects.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-card__number">3</div>
+            <div class="step-card__icon">🏆</div>
+            <h4 class="step-card__title">Achieve & Grow</h4>
+            <p class="step-card__desc">Complete courses, earn certificates, and build the skills you need for your dream career.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         TESTIMONIALS
+         ═══════════════════════════════════════ -->
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <div class="section__header" data-reveal>
+          <span class="section__subtitle">Student Stories</span>
+          <h2 class="section__title">What Our Learners Say</h2>
+          <p class="section__desc">Join thousands of satisfied students who have transformed their careers.</p>
+        </div>
+
+        <div class="testimonials__track" id="testimonials-track">
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+            <p class="testimonial-card__text">"LearnVerse completely changed my career trajectory. The web development course was incredibly comprehensive and the instructor's teaching style made complex concepts easy to understand."</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">SA</div>
+              <div class="testimonial-card__author-info">
+                <h5>Sarah Anderson</h5>
+                <p>Frontend Developer at Google</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+            <p class="testimonial-card__text">"The data science track was mind-blowing. I went from barely knowing Python to building machine learning models in just 3 months. The projects were incredibly practical."</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">MK</div>
+              <div class="testimonial-card__author-info">
+                <h5>Michael Kim</h5>
+                <p>Data Analyst at Netflix</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+            <p class="testimonial-card__text">"As a self-taught designer, LearnVerse filled in all the gaps in my knowledge. The UI/UX course helped me land my dream job. I can't recommend it enough!"</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">EP</div>
+              <div class="testimonial-card__author-info">
+                <h5>Elena Petrov</h5>
+                <p>Senior Designer at Airbnb</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+            <p class="testimonial-card__text">"The business strategy courses on LearnVerse gave me the confidence to launch my own startup. The mentorship community is incredibly supportive and valuable."</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">JR</div>
+              <div class="testimonial-card__author-info">
+                <h5>James Rodriguez</h5>
+                <p>Founder & CEO, TechFlow</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+            <p class="testimonial-card__text">"I've tried many online platforms but LearnVerse stands out. The production quality of the videos, the depth of content, and the community support are all top-notch."</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">LW</div>
+              <div class="testimonial-card__author-info">
+                <h5>Lisa Wang</h5>
+                <p>Product Manager at Spotify</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonials__nav">
+          <button class="testimonials__nav-btn" id="testimonials-prev" aria-label="Previous testimonial">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="testimonials__nav-btn" id="testimonials-next" aria-label="Next testimonial">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         CTA BANNER
+         ═══════════════════════════════════════ -->
+    <section class="cta-banner" id="cta">
+      <div class="container">
+        <div class="cta-banner__inner" data-reveal="scale">
+          <div class="cta-banner__content">
+            <h2 class="cta-banner__title">Ready to Start Your Learning Journey?</h2>
+            <p class="cta-banner__desc">Join 25,000+ students already learning on LearnVerse. Get access to premium courses, community support, and career resources.</p>
+            <form class="cta-banner__form" id="cta-form" onsubmit="return false;">
+              <input type="email" class="cta-banner__input" placeholder="Enter your email address" aria-label="Email address">
+              <button type="submit" class="cta-banner__btn">Get Started Free</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         FAQ
+         ═══════════════════════════════════════ -->
+    <section class="faq section" id="faq">
+      <div class="container">
+        <div class="faq__grid">
+          <div class="faq__info" data-reveal="left">
+            <span class="section__subtitle">Got Questions?</span>
+            <h2>Frequently Asked Questions</h2>
+            <p>Everything you need to know about LearnVerse. Can't find the answer you're looking for? Reach out to our support team.</p>
+            <a href="#cta" class="btn btn--primary">Contact Support</a>
+          </div>
+
+          <div class="accordion" id="faq-accordion" data-reveal="right">
+            <div class="accordion__item">
+              <button class="accordion__header" aria-expanded="false">
+                How do I get started with LearnVerse?
+                <svg class="accordion__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div class="accordion__body">
+                <div class="accordion__content">
+                  Getting started is easy! Simply browse our course catalog, find a course that interests you, and click "Enroll Now." You can start with our free courses to get a feel for the platform, or jump straight into a premium course. No prior experience is required for beginner-level courses.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <button class="accordion__header" aria-expanded="false">
+                Are the courses self-paced?
+                <svg class="accordion__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div class="accordion__body">
+                <div class="accordion__content">
+                  Yes! All our courses are 100% self-paced. You can learn at your own schedule, pause and resume anytime, and revisit lessons as many times as you need. There are no deadlines or time limits, so you can balance learning with your other commitments.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <button class="accordion__header" aria-expanded="false">
+                Do I get a certificate upon completion?
+                <svg class="accordion__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div class="accordion__body">
+                <div class="accordion__content">
+                  Absolutely! Upon completing a course and passing the final assessment, you'll receive a verified digital certificate. These certificates can be shared on LinkedIn, added to your resume, or presented to employers as proof of your new skills.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <button class="accordion__header" aria-expanded="false">
+                What payment methods do you accept?
+                <svg class="accordion__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div class="accordion__body">
+                <div class="accordion__content">
+                  We accept all major credit and debit cards (Visa, Mastercard, American Express), PayPal, and bank transfers for select regions. We also offer installment plans for premium bundles. All transactions are secured with 256-bit SSL encryption.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <button class="accordion__header" aria-expanded="false">
+                Can I access courses on my mobile device?
+                <svg class="accordion__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div class="accordion__body">
+                <div class="accordion__content">
+                  Yes! LearnVerse is fully responsive and works seamlessly on all devices — smartphones, tablets, laptops, and desktops. You can switch between devices and pick up right where you left off. We also offer an offline mode for downloaded lessons.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <button class="accordion__header" aria-expanded="false">
+                Is there a refund policy?
+                <svg class="accordion__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div class="accordion__body">
+                <div class="accordion__content">
+                  We offer a 30-day money-back guarantee on all paid courses. If you're not completely satisfied with a course, simply contact our support team within 30 days of purchase for a full refund — no questions asked. Your satisfaction is our top priority.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="footer__brand-logo">
+          <div class="footer__brand-logo-icon">🎓</div>
+          LearnVerse
+        </a>
+        <p>Empowering learners worldwide with accessible, high-quality education. Join our community and start your journey to success.</p>
+        <div class="footer__social">
+          <a href="#" class="footer__social-link" aria-label="Twitter">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#testimonials">Success Stories</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="#courses">Web Development</a></li>
+          <li><a href="#courses">UI/UX Design</a></li>
+          <li><a href="#courses">Data Science</a></li>
+          <li><a href="#courses">Business</a></li>
+          <li><a href="#courses">Marketing</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Stay Updated</h4>
+        <p style="font-size:var(--fs-sm); color:var(--clr-text-muted); margin-bottom:var(--sp-4);">Subscribe to our newsletter for the latest courses and updates.</p>
+        <div class="footer__newsletter">
+          <form class="footer__newsletter-form" onsubmit="return false;">
+            <input type="email" class="footer__newsletter-input" placeholder="Your email" aria-label="Newsletter email">
+            <button type="submit" class="footer__newsletter-btn">→</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="footer__bottom-inner">
+        <p class="footer__copyright">© 2026 LearnVerse. All rights reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/platform.js"></script>
+  <script src="js/courses.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
