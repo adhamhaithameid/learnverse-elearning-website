@@ -35,6 +35,10 @@
     grid-template-columns: repeat(2, 1fr);
   }
 
+  .about__grid {
+    grid-template-columns: 1fr;
+  }
+
   .catalog__grid {
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
   }
@@ -172,6 +176,16 @@
   .catalog__toolbar {
     flex-direction: column;
     align-items: stretch;
+  }
+
+  .about__highlight {
+    grid-template-columns: 1fr;
+    text-align: center;
+    justify-items: center;
+  }
+
+  .about__panel {
+    padding: var(--sp-6);
   }
 
   .catalog__toolbar-controls {
